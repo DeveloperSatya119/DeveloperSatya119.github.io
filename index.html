@@ -1,27 +1,248 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Satya's Resume</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio and online resume of Satyabrata Samantaray, Software Engineer with 10+ years of experience in .NET, Azure, React, SQL Server, and enterprise application development." />
+  <title>Satyabrata Samantaray | Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <h1>Developer Satya</h1>
-    <h2>Software Developer</h2>
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="#home" class="logo">SS</a>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+      </div>
+    </nav>
+  </header>
 
-    <h3>Skills</h3>
-    <ul>
-        <li>Java</li>
-        <li>Spring Boot</li>
-        <li>Angular</li>
-        <li>SQL</li>
-    </ul>
+  <main>
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Software Engineer · Hyderabad, India</p>
+          <h1>Satyabrata Samantaray</h1>
+          <p class="hero-subtitle">Building enterprise-grade applications with .NET Core, Azure, React, SQL Server, Docker, and CI/CD.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="Satyabrata_Samantaray_Resume.pdf" download>Download Resume</a>
+            <a class="btn secondary" href="#projects">View Projects</a>
+          </div>
+          <div class="quick-links">
+            <a href="mailto:s.samantaray1988@gmail.com">s.samantaray1988@gmail.com</a>
+            <span>•</span>
+            <a href="tel:+919494212012">+91 9494212012</a>
+            <span>•</span>
+            <a href="https://www.linkedin.com/in/satya119" target="_blank" rel="noopener">LinkedIn</a>
+            <span>•</span>
+            <a href="https://github.com/DeveloperSatya119" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+        <div class="profile-card reveal">
+          <div class="avatar">SS</div>
+          <h2>10+ Years</h2>
+          <p>Enterprise software delivery across logistics, healthcare, and financial services.</p>
+          <div class="stats">
+            <div><strong>5+</strong><span>Freelance Apps</span></div>
+            <div><strong>.NET 8</strong><span>Core Stack</span></div>
+            <div><strong>Azure</strong><span>Cloud & DevOps</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <h3>Experience</h3>
-    <p>Your experience here...</p>
+    <section id="about" class="section">
+      <div class="container two-column">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About Me</p>
+          <h2>Results-driven engineer focused on reliable, scalable systems.</h2>
+        </div>
+        <div class="card reveal">
+          <p>I am a Software Engineer with 10+ years of experience designing, developing, and delivering enterprise applications. My work spans logistics automation, healthcare platforms, financial workflows, reporting systems, and production support.</p>
+          <p>I specialize in .NET Core, C#, MAUI, React, SQL Server, Microsoft Azure, Docker, CI/CD, and API-driven systems. I enjoy converting complex business workflows into clean, maintainable, production-ready solutions.</p>
+        </div>
+      </div>
+    </section>
 
-    <h3>Education</h3>
-    <p>Your education here...</p>
+    <section id="skills" class="section alt-section">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <p class="eyebrow">Technical Skills</p>
+          <h2>Core technology stack</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card reveal"><span>C# / VB.NET</span><div class="bar"><i style="width: 92%"></i></div></div>
+          <div class="skill-card reveal"><span>.NET Core / ASP.NET MVC</span><div class="bar"><i style="width: 94%"></i></div></div>
+          <div class="skill-card reveal"><span>MAUI / WinForms</span><div class="bar"><i style="width: 82%"></i></div></div>
+          <div class="skill-card reveal"><span>React / JavaScript</span><div class="bar"><i style="width: 78%"></i></div></div>
+          <div class="skill-card reveal"><span>SQL Server / MySQL</span><div class="bar"><i style="width: 90%"></i></div></div>
+          <div class="skill-card reveal"><span>Microsoft Azure</span><div class="bar"><i style="width: 84%"></i></div></div>
+          <div class="skill-card reveal"><span>Docker / CI/CD</span><div class="bar"><i style="width: 78%"></i></div></div>
+          <div class="skill-card reveal"><span>GitHub / Azure DevOps</span><div class="bar"><i style="width: 86%"></i></div></div>
+        </div>
+      </div>
+    </section>
 
-    <h3>Contact</h3>
-    <p>Email: your@email.com</p>
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <p class="eyebrow">Professional Experience</p>
+          <h2>Experience timeline</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span class="timeline-date">Oct 2024 – Present</span>
+            <h3>Software Engineer · Minfy Technologies</h3>
+            <p class="muted">Clients: POS Malaysia, Ascent Healthcare</p>
+            <ul>
+              <li>Developed ARC, a microservices-based healthcare platform using .NET 8, MS SQL, Azure Blob Storage, Docker, and CI/CD.</li>
+              <li>Delivered EST Online and EST Offline to automate shipment lifecycle workflows for POS Malaysia.</li>
+              <li>Optimized SQL jobs and SSRS/RDLC reporting pipelines to improve reporting speed and reduce database load.</li>
+            </ul>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-date">Jul 2023 – Oct 2024</span>
+            <h3>Software Developer · Qubitfy LLC</h3>
+            <p class="muted">Client: ePost Global Shipping</p>
+            <ul>
+              <li>Built Momentum App and real-time Parcel Tracking System with .NET Core and Azure Functions.</li>
+              <li>Improved API responsiveness by refactoring bottlenecks under peak load.</li>
+              <li>Provisioned Azure VMs, APIM, and Application Insights with structured logging.</li>
+            </ul>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-date">Oct 2022 – Jul 2023</span>
+            <h3>Senior Software Engineer · VirtueSoft</h3>
+            <p class="muted">Client: Fedbank Financial Services</p>
+            <ul>
+              <li>Built Incentive Calculator and Vendor Management System using .NET Core REST APIs.</li>
+              <li>Automated multi-tier incentive computation workflows and enabled audit trails.</li>
+            </ul>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-date">May 2020 – Sep 2022</span>
+            <h3>Software Developer · RBL Finserve Limited</h3>
+            <ul>
+              <li>Designed Asset Management, RFSOne, Ticket Management, and Rent Management systems.</li>
+              <li>Implemented REST APIs, role-based access control, and audit trail logging.</li>
+            </ul>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-date">Aug 2015 – May 2020</span>
+            <h3>.NET Developer · Bharat Financial Inclusion Ltd</h3>
+            <ul>
+              <li>Delivered IT Asset Management and Ticket Management systems using WinForms and SQL Server.</li>
+              <li>Improved performance by refactoring data access layers with optimized ADO.NET patterns.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt-section">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <p class="eyebrow">Key Achievements</p>
+          <h2>Business impact</h2>
+        </div>
+        <div class="achievement-grid">
+          <div class="achievement-card reveal">Eliminated manual shipment data entry for POS Malaysia with end-to-end logistics automation.</div>
+          <div class="achievement-card reveal">Replaced spreadsheet-based incentive reconciliation with an automated financial workflow.</div>
+          <div class="achievement-card reveal">Improved production incident response through Azure monitoring and structured logging.</div>
+          <div class="achievement-card reveal">Delivered 5+ live freelance applications across healthcare, e-commerce, BGV, interviews, and document tracking.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <p class="eyebrow">Freelance Projects</p>
+          <h2>Selected project work</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <h3>HealthCheckup App</h3>
+            <p>Health camp management application for scheduling and tracking patient checkups.</p>
+            <div class="tags"><span>ASP.NET Core</span><span>SQL Server</span></div>
+            <a href="https://healthcamp.bidyut.in" target="_blank" rel="noopener">Visit project</a>
+          </article>
+          <article class="project-card reveal">
+            <h3>E-Commerce Platform</h3>
+            <p>Full-stack e-commerce site with cart, order management, and GST calculation.</p>
+            <div class="tags"><span>ASP.NET Core</span><span>Bootstrap</span><span>MySQL</span></div>
+            <a href="https://ewsip.com" target="_blank" rel="noopener">Visit project</a>
+          </article>
+          <article class="project-card reveal">
+            <h3>Background Verification Portal</h3>
+            <p>Automated BGV workflow platform for candidate document verification.</p>
+            <div class="tags"><span>ASP.NET Core</span><span>SQL Server</span></div>
+            <a href="https://bgv.edrushti.in" target="_blank" rel="noopener">Visit project</a>
+          </article>
+          <article class="project-card reveal">
+            <h3>Online Interview Portal</h3>
+            <p>Online assessment platform supporting .NET, Java, QA, and BA interview tracks.</p>
+            <div class="tags"><span>Assessments</span><span>Web App</span></div>
+            <a href="https://examsonline.edrushti.in" target="_blank" rel="noopener">Visit project</a>
+          </article>
+          <article class="project-card reveal">
+            <h3>Document Tracking System</h3>
+            <p>Centralized document lifecycle tracking with role-based access and audit trail.</p>
+            <div class="tags"><span>RBAC</span><span>Audit Trail</span></div>
+            <a href="https://dts.edrushti.in" target="_blank" rel="noopener">Visit project</a>
+          </article>
+          <article class="project-card reveal">
+            <h3>Hotel Management System</h3>
+            <p>Hotel operations app covering booking, check-in/check-out, billing, staff, and reporting.</p>
+            <div class="tags"><span>ASP.NET Core</span><span>SQL Server</span></div>
+            <a href="https://github.com/DeveloperSatya119/HotelManagementSystem-Public" target="_blank" rel="noopener">GitHub repo</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt-section">
+      <div class="container two-column">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Education</p>
+          <h2>Bachelor of Science</h2>
+        </div>
+        <div class="card reveal">
+          <h3>Utkal University, Bhubaneswar</h3>
+          <p class="muted">Completed in 2011</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container contact-card reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's build something reliable and scalable.</h2>
+        <p>Available for software engineering roles, enterprise application development, cloud integration, and freelance projects.</p>
+        <div class="contact-actions">
+          <a class="btn primary" href="mailto:s.samantaray1988@gmail.com">Email Me</a>
+          <a class="btn secondary" href="Satyabrata_Samantaray_Resume.pdf" target="_blank">View Resume</a>
+          <a class="btn secondary" href="https://www.linkedin.com/in/satya119" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Satyabrata Samantaray. Built with HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
